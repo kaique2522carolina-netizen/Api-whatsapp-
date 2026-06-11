@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: whatsapp-rastreio-express
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: API_KEY
+        generateValue: true
+      - key: PORT
+        value: 3000
